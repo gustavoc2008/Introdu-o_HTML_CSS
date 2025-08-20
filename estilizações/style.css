@@ -1,0 +1,166 @@
+/* Seletor Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#cabecalho {
+    background-color: rgb(255, 255, 255); 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    width: 60px;
+    height: 60px;
+    display: flex;
+}
+
+#logo2 {
+    position: relative;
+    right: 40px;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    /* opacity: 0; - opacidade da imagem */
+    /* z-index: 1; - camada onde fica */
+}
+
+#links {
+    display: flex;
+    gap: 10px;
+}
+
+#cabecalho > nav > a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+#ofertas {
+    display: flex;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#produto {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 360px;
+    bottom: 0px;
+
+}
+
+#produto > img{
+    width: 300px;
+    height: 300px;
+}
+
+#produto > h3{
+    font-size: medium;
+    color: black;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#produto > span{
+    font-size: medium;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+#produto2 {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 835px;
+    bottom: 378px;
+
+}
+
+#produto2 > img{
+    width: 200px;
+    height: 200px;
+}
+
+#produto2 > h3{
+    font-size: medium;
+    color: black;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#produto2 > span{
+    font-size: medium;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+/* SEÇÃO PRODUTOS */
+
+#container-flex-produtos{
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 10px;
+    row-gap: 10px;
+    flex-wrap: wrap;
+}
+
+.card-produto{
+    background-color: #ffffff;
+    width: 200px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid #9d0000; /* Atribui Borda */
+    border-radius: 10px; /* Arredonda a Borda */
+}
+
+.card-produto > img{
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    object-position: top;
+}
+
+/* FORMULARIO */
+
+#container-flex-suporte{
+    /* background-color: #006a8e; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+
+}
+
+form{
+    background-color: #7d0000;
+    width: 50%;
+    height: 1000px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-campo-input{
+    height: 35px;
+    border: 4px solid #fafafa;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.botao{
+    background-color: aqua;
+    height: 35px;
+    width: 100px;
+    border: 4px solid #417f41;
+    border-radius: 10px;
+}

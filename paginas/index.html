@@ -9,17 +9,17 @@
     <meta name="description" content="Site com proposito de explicar o HTML como ao todo">
     <title> Nike </title>
 
-    <link rel="shortcut icon" href="./Logo.png" type="image/x-icon">
-    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="../arquivos/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../estilizações/style.css">
 </head>
 
 <body>
 
     <header id="cabecalho">
-        <img id="logo" src="./transferir.png" alt="Foto da logo">
+        <img id="logo" src="../arquivos/logo2.png" alt="Foto da logo">
         <br />
         <br />
-        <img id="logo2" src="./images.png" alt="foto da segunda logo">
+        <img id="logo2" src="../arquivos/logo.png" alt="foto da segunda logo">
 
         <nav id="links">
             <a href="https://www.youtube.com/watch?v=oYzkKDmflco"> Acessibilidade</a>
@@ -45,52 +45,59 @@
         <section>
             <h2 id="ofertas"> Ofertas </h2>
 
-            <div id="produto">
-                <img src="./oferta.avif" alt="Oferta Tenis Nike Court Borough Low Recraft Infantil">
-                <h3> Tenis Nike Court Borough Low Recraft Infantil </h3>
-                <span> Pré-Adoslecente/Casual </span>
-                <br/>
-                <span> R$ 341,99 no Pix </span>
+            <div id="container-flex-produtos">
 
-                <!--
+                <article class="card-produto">
+                    <img src="../arquivos/oferta.avif" alt="Oferta Tenis Nike Court Borough Low Recraft Infantil"> 
+                    <h3> Tenis Nike Court Borough Low Recraft Infantil </h3>
+                    <span> Pré-Adoslecente/Casual </span>
+                    <span> R$ 341,99 no Pix </span>
+                </article>
 
-                <img src="./oferta3.avif" alt="Oferta Camiseta Nike Sportswear JDI Masculina">
-                <h3> Camiseta Nike Sportswear JDI Masculina </h3>
-                <h4> Casual </h4>
-                <h5> R$ 66,49 no Pix </h5> -->
-            </div>
+                <article class="card-produto">
+                    <img src="../arquivos/oferta2.avif" alt="Oferta Tenis Nike Court Borough Low Recraft Infantil">
+                    <h3> Tenis Nike Court Borough Low Recraft Infantil </h3>
+                    <span> Pré-Adoslecente/Casual </span>
+                    <span> R$ 341,99 no Pix </span>
+                </article>
 
-            <div id="produto2">
-                <img src="./oferta2.avif" alt="Oferta Tenis Nike Court Vision Low Next Nature Feminino">
+                <article class="card-produto">
+                    <img src="../arquivos/oferta3.avif" alt="Oferta Tenis Nike Court Borough Low Recraft Infantil">
+                    <h3> Tenis Nike Court Borough Low Recraft Infantil </h3>
+                    <span> Pré-Adoslecente/Casual </span>
+                    <span> R$ 341,99 no Pix </span>
+                </article>
+
+                <!--Oferta Tenis Nike Court Vision Low Next Nature Feminino
                 <h3> Tenis Nike Court Vision Low Next Nature Feminino </h3>
-                <span> Casual </span>
-                <br/>
-                <span> R$ 379,99 no Pix </span>
+                    <span> Casual </span>
+                    <span> R$ 379,99 no Pix </span>-->
+
+
+                <!--Oferta Camiseta Nike Sportswear JDI Masculina
+                <h3> Camiseta Nike Sportswear JDI Masculina </h3>
+                    <span> Casual </span>
+                    <span> R$ 66,49 no Pix </span>-->
+
+
             </div>
+
         </section>
 
-        <section>
+        <section id="container-flex-suporte">
             <h2 #suporte> Suporte ao Cliente </h2>
             <form>
                 <label for="Campo Nome"> Nome Completo: </label>
-                <input type="text" placeholder="Digite seu nome completo" id="Campo Nome">
-
-                <br /> <!--QUEBRA A LINHA-->
+                <input class="form-campo-input" type="text" placeholder="Digite seu nome completo" id="Campo Nome">
 
                 <label for="Campo E-mail"> E-mail: </label>
-                <input type="email" name="" id="Campo E-mail">
-
-                <br />
+                <input class="form-campo-input"type="email" name="" id="Campo E-mail">
 
                 <label for="Campo Senha"> Senha: </label>
-                <input type="password" name="" id="Campo Senha">
-
-                <br />
+                <input class="form-campo-input" type="password" name="" id="Campo Senha">
 
                 <label for="Campo Upload"> Upload: </label>
-                <input type="file" name="" id="Campo Upload">
-
-                <br />
+                <input class="form-campo-input" type="file" name="" id="Campo Upload">
 
                 <label for="Campo Estado"> Seu Estado: </label>
                 <select id="Campo Estado">
@@ -103,31 +110,24 @@
                     <option value="BA">BA</option>
                 </select>
 
-                <br />
-
-                <input type="checkbox" name="" id="">
+                <input class="form-campo-input" type="checkbox" name="" id="">
                 <label for=""> Li e Concordo com os Termos e Condições </label>
 
-                <br />
-
                 <label for=""> Sexo: </label>
-                <br />
 
                 <label for=""> Feminino </label>
-                <input type="radio" name="opcao-genero" id="" value="Feminino">
+                <input class="form-campo-input" type="radio" name="opcao-genero" id="" value="Feminino">
 
                 <label for=""> Masculino </label>
-                <input type="radio" name="opcao-genero" id="" value="Masculino">
+                <input class="form-campo-input" type="radio" name="opcao-genero" id="" value="Masculino">
 
-                <br />
 
                 <label for=""> Descrição: </label>
                 <textarea name="" id="" required></textarea>
 
-                <br />
 
-                <button type="submit"> Enviar </button>
-                <button type="reset"> Limpar </button>
+                <button class= "botao" type="submit"> Enviar </button>
+                <button class= "botao" type="reset"> Limpar </button>
 
             </form>
         </section>
